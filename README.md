@@ -102,6 +102,22 @@ Total: 2 | Passed: 1 | Failed: 1
 - PASS / FAIL is a technical presence check. It says nothing about rankings, citations or visibility in AI answers.
 - Some sites block automated requests. A failed request is reported as such, not guessed around.
 
+## Connected ChatGPT tools
+
+The Litzki Systems tool integration for ChatGPT provides two complementary
+robots.txt tools:
+
+- `robots_txt_check` evaluates a supplied robots.txt file against documented
+  crawler and path combinations. It applies Google's interpretation of RFC 9309.
+  You provide the file contents; the tool does not fetch the website.
+- `ai_crawlers_list` returns the documented user-agent names, providers and
+  purposes of 21 AI crawlers, grouped by training, AI search and user-requested
+  fetches.
+
+These tools complement infra-check's domain-level scan with a more detailed
+robots.txt rule evaluation and a reference list of AI crawlers. They run through
+the connected ChatGPT tool integration and do not change the standalone CLI.
+
 ## License
 
 Released under the [MIT License](LICENSE).
@@ -160,6 +176,24 @@ Alle Optionen stehen in der Tabelle im englischen Teil.
 - Geprüft werden nur die Startseite und die Dateien im Stammverzeichnis.
 - PASS / FAIL ist eine technische Vorhandensein-Prüfung, keine Aussage über Rankings, Zitierungen oder Sichtbarkeit in KI-Antworten.
 - Manche Websites blockieren automatisierte Anfragen. Eine gescheiterte Anfrage wird als solche gemeldet, nicht geschätzt.
+
+## Verbundene ChatGPT-Werkzeuge
+
+Die Litzki-Systems-Werzeugintegration für ChatGPT stellt zwei ergänzende
+Werkzeuge rund um `robots.txt` bereit:
+
+- `robots_txt_check` wertet eine bereitgestellte robots.txt-Datei anhand
+  dokumentierter Crawler und Pfade aus. Das Werkzeug folgt der Google-Auslegung
+  von RFC 9309. Der vollständige Dateiinhalt kommt vom Aufrufer. Das Werkzeug
+  ruft die Website selbst nicht ab.
+- `ai_crawlers_list` liefert die dokumentierten User-Agent-Namen, Anbieter und
+  Zwecke von 21 KI-Crawlern. Die Liste unterscheidet Training, KI-Suche und
+  Abrufe auf Nutzeranfrage.
+
+Diese Werkzeuge ergänzen den Domain-Scan von infra-check um eine detaillierte
+Auswertung der robots.txt-Regeln und eine Referenzliste der KI-Crawler. Sie
+laufen über die verbundene ChatGPT-Werzeugintegration und verändern das
+eigenständige Kommandozeilen-Werkzeug nicht.
 
 ## Lizenz
 
